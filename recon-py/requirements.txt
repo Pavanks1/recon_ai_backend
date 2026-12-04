@@ -1,0 +1,17 @@
+python-dotenv>=1.1.1
+fastapi>=0.116.1
+numpy
+overloading>=0.5.0
+packaging>=25.0
+PyYAML>=6.0.2
+regex>=2025.7.34
+SQLAlchemy>=2.0.42
+uvicorn>=0.35.0
+python-docx>=1.2.0
+pillow>=12.1.0
+pandas>=2.2.2
+python-multipart>=0.0.20
+psycopg[binary]>=3.2.9
+pypdf>=5.9.0
+pypdfium2>=5.0.0
+pytesseract>=0.3.13
